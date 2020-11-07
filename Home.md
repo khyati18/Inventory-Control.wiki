@@ -1,8 +1,8 @@
-Welcome to the documentation associated with LAP final project,**Inventory-Control!**
+Welcome to the documentation associated with LAP final project, **Inventory-Control!**
 
 * [Requirements](https://github.com/khyati18/Inventory-Control/blob/main/Documentation/REQUIREMENTS.md)
 * [Design](https://github.com/khyati18/Inventory-Control/blob/main/Documentation/DESIGN.md)
-* [User Manual](https://github.com/khyati18/Inventory-Control/blob/main/Documentation/SETUP_GUIDE.md)
+* [Local Setup Guide](https://github.com/khyati18/Inventory-Control/blob/main/Documentation/SETUP_GUIDE.md)
 
 
 
